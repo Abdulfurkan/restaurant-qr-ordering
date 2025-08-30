@@ -1,0 +1,13 @@
+{
+  "name": "QR Table Ordering",
+  "short_name": "QR Order",
+  "description": "Modern QR code table ordering system for restaurants",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#f97316",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "icons": [],
+  "categories": ["food", "business", "productivity"]
+}
